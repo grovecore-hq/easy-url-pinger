@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "easy-url-pinger"
+version = "0.1.1"
+description = "Lightweight Python CLI utility (bcdf8d) for url pinger with clean stdout formatting."
+authors = [{ name = "grovecore-hq" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+url-pinger = "url_pinger.cli:main"
